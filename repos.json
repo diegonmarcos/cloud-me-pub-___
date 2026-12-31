@@ -17,6 +17,17 @@
       "url": "git@github.com:diegonmarcos/cloud-me-pub-shared.git",
       "private": false,
       "doc": "Sources of the b_MyData group, split from front-projects (#1072); snapshot copy, paths mirror the original layout."
+    },
+    {
+      "name": "cloud-me-pub-stack",
+      "url": "git@github.com:diegonmarcos/cloud-me-pub-stack.git",
+      "private": false,
+      "renamed_from": [
+        "cloud-infra-desktop",
+        "cloud-u-desktop",
+        "cloudy-u-desktop"
+      ],
+      "doc": "Workstation + device configuration, nix flakes, the superapp. Holds the Claude SoT (da_my-ai/src/data/claude)."
     }
   ],
   "_root_doc": "No entries carry a group field - every member links at the root of this index, same as CG and Fin-CM."
